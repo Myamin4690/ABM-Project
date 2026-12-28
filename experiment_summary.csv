@@ -1,0 +1,4 @@
+Policy,evacuation_rate_mean,evacuation_rate_std,mean_response_lag_mean,mean_response_lag_std,mean_fatigue_mean,mean_fatigue_std,false_alarm_exposure_mean,false_alarm_exposure_std
+B1,61.02,5.49,1.24,0.08,0.77,0.0,96.64,5.41
+B2,95.73,1.03,1.6,0.1,0.61,0.01,49.08,12.05
+B3,100.0,0.0,1.53,0.14,0.23,0.0,42.03,12.86

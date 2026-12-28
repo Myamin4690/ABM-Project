@@ -1,0 +1,10 @@
+tick,street_id,risk_level,false_alarm,policy
+0,S1,Warning,False,B1_Static Broadcast Policy
+0,S2,Warning,True,B1_Static Broadcast Policy
+1,S3,Warning,False,B1_Static Broadcast Policy
+2,S1,Critical,False,B1_Static Broadcast Policy
+2,S2,Critical,False,B1_Static Broadcast Policy
+2,S4,Critical,False,B1_Static Broadcast Policy
+2,S5,Warning,False,B1_Static Broadcast Policy
+3,S3,Critical,False,B1_Static Broadcast Policy
+3,S6,Warning,False,B1_Static Broadcast Policy

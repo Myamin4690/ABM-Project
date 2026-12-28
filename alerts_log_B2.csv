@@ -1,0 +1,15 @@
+tick,street_id,risk_level,false_alarm,policy
+1,S1,Critical,False,B2
+1,S2,Warning,False,B2
+1,S3,Warning,False,B2
+2,S1,Critical,False,B2
+2,S2,Critical,False,B2
+2,S3,Critical,False,B2
+2,S4,Warning,False,B2
+2,S5,Warning,True,B2
+3,S1,Critical,False,B2
+3,S2,Critical,False,B2
+3,S3,Critical,False,B2
+3,S4,Critical,False,B2
+3,S5,Critical,False,B2
+3,S6,Warning,False,B2

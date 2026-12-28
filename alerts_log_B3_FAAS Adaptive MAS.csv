@@ -1,0 +1,10 @@
+tick,street_id,risk_level,false_alarm,policy
+0,S1,Warning,True,B3_FAAS Adaptive MAS
+1,S2,Warning,False,B3_FAAS Adaptive MAS
+1,S3,Warning,True,B3_FAAS Adaptive MAS
+2,S1,Critical,False,B3_FAAS Adaptive MAS
+2,S4,Warning,False,B3_FAAS Adaptive MAS
+3,S2,Critical,False,B3_FAAS Adaptive MAS
+3,S3,Critical,False,B3_FAAS Adaptive MAS
+3,S5,Critical,False,B3_FAAS Adaptive MAS
+3,S6,Warning,True,B3_FAAS Adaptive MAS
